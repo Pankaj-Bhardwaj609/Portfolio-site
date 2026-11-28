@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body bgcolor="grey">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="home">
+        <h1> Welcome to My Portfolio</h1>
+        <p>Hi, I'm Pankaj  Bhardwaj, a passionate Data Scientist.</p>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>So basically, i belongs from Kotdwara a city in Uttarakhand.</p> 
+        <p>I have done my Schooling from Shri Guru Ram Rai Public School, Uttarakhand. Where i completed my Sr.Secondary Education from Science with Mathematics major.</p>
+        <p>I graduated with a B.Tech degree in Computer Science Engineering major from Uttaranchal University in Dehradun, Uttarakhand.</p>
+        <p>I have 3 months experience as an Intern in UI/UX Designing, 3 months experience in Full Stack Web Development as an Intern.</p>
+        <p>I have done a major project in UI/UX Designing, that is an E-commerce Web Application.</p>
+        <p>I have done a major project in Full Stack Web Project, that is a Tour and Travel based Website.</p>
+        <p>I have done several projects realted with Chat Bots for different platforms using APIs in Python Language.</p>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+        <div class="project-list">
+            <!-- Add project items here -->
+            <div class="project-item" id="project-item">
+                <h3>Grocery Mart</h3>
+                <img src="freshmart.jpg" alt="A E-commerce website" style="width: 100%; height: auto;">
+                <p>This is an E-Commerce Web Application for Online Grocery and fresh Vegetable shopping @ lowest MRP.</p>
+                <p>I used Figma and FigJam for this project.</p>
+            </div>
+            <div class="project-item" id="project-item">
+                <h3>Devbhoomi Travels</h3>
+                <img src="Home1.JPG" alt="A Tour and Travel Website" style="width: 100%; height: auto;">
+                <p>This is a Tour and Travel based Website for Online Booking of Hotels, Flights, and Buses.</p>
+                <p>I used HTML, CSS, JavaScript, PHP, mySQL and Bootstrap for this project.</p
+           </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <form action="mailto:bhardwajpankaj609@outlook.com" method="post" enctype="text/plain">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Pankaj Bhardwaj. All rights reserved.</p>
+    </footer>
+</body>
+</html>
